@@ -1,8 +1,8 @@
 streamlit
-plotly
 pandas
 numpy
 matplotlib
+plotly
 scikit-learn
-tensorflow
 joblib
+tensorflow
