@@ -1,8 +1,8 @@
 streamlit
-pandas
-numpy
-matplotlib
-plotly
-scikit-learn
-joblib
-tensorflow
+tensorflow==2.19.0
+numpy==2.1.3
+pandas==2.3.1
+matplotlib==3.10.3
+plotly==6.2.0
+scikit-learn==1.7.1
+joblib==1.5.1
